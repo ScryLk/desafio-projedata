@@ -1,0 +1,80 @@
+{
+  "app": {
+    "title": "Desafio Projedata"
+  },
+  "nav": {
+    "products": "Produtos",
+    "rawMaterials": "Matérias-Primas",
+    "optimization": "Otimização"
+  },
+  "language": {
+    "label": "Idioma",
+    "pt-BR": "Português",
+    "en": "English"
+  },
+  "common": {
+    "code": "Código",
+    "name": "Nome",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "delete": "Excluir",
+    "remove": "Remover",
+    "stock": "Estoque",
+    "unit": "un."
+  },
+  "products": {
+    "title": "Produtos",
+    "subtitle": "Gerencie os produtos e suas composições.",
+    "newProduct": "+ Novo Produto",
+    "modalTitle": "Novo Produto",
+    "priceLabel": "Preço (R$)",
+    "codePlaceholder": "Ex: PROD-001",
+    "namePlaceholder": "Ex: Cadeira de Escritório",
+    "compositionTitle": "Composição (Matérias-Primas)",
+    "selectPlaceholder": "Selecione...",
+    "stockOption": "estoque: {quantity}",
+    "qtyPlaceholder": "Qtd",
+    "noComposition": "Nenhuma matéria-prima adicionada.",
+    "saveProduct": "Salvar Produto",
+    "validationCodeNamePrice": "Preencha código, nome e um preço válido.",
+    "validationComposition": "Adicione pelo menos uma matéria-prima à composição.",
+    "errorSave": "Erro ao salvar produto.",
+    "errorLoad": "Erro ao carregar produtos.",
+    "emptyState": "Nenhum produto cadastrado.",
+    "compositionLabel": "Composição",
+    "confirmDelete": "Tem certeza que deseja excluir este produto?",
+    "errorDelete": "Erro ao excluir produto.",
+    "footer": "{count} produto(s) cadastrado(s)."
+  },
+  "rawMaterials": {
+    "title": "Matérias-Primas",
+    "subtitle": "Gerencie o estoque de matérias-primas.",
+    "newMaterial": "+ Nova Matéria-Prima",
+    "modalTitle": "Nova Matéria-Prima",
+    "codePlaceholder": "Ex: MP-001",
+    "namePlaceholder": "Ex: Madeira",
+    "stockQuantityLabel": "Quantidade em Estoque",
+    "validationCodeName": "Preencha código e nome.",
+    "validationStockNegative": "Quantidade em estoque não pode ser negativa.",
+    "errorSave": "Erro ao salvar matéria-prima.",
+    "errorLoad": "Erro ao carregar matérias-primas.",
+    "emptyState": "Nenhuma matéria-prima cadastrada.",
+    "footer": "{count} matéria(s)-prima(s) cadastrada(s)."
+  },
+  "optimization": {
+    "title": "Otimização de Produção",
+    "subtitle": "Sugestão baseada em algoritmo para maximizar o valor de venda com o estoque disponível.",
+    "totalRevenue": "Receita Total Estimada",
+    "errorLoad": "Erro ao carregar sugestão de produção.",
+    "retry": "Tentar novamente",
+    "emptyState": "Nenhuma sugestão de produção disponível. Cadastre produtos e matérias-primas primeiro.",
+    "headerProduct": "Produto",
+    "headerQuantity": "Quantidade",
+    "headerUnitPrice": "Preço Unitário",
+    "headerTotalValue": "Valor Total",
+    "strategyTitle": "Detalhes da Estratégia:",
+    "strategyItem1": "Prioriza produtos com maior valor unitário de venda.",
+    "strategyItem2": "Matérias-primas alocadas sequencialmente até o esgotamento.",
+    "strategyItem3": "Conflitos de recursos resolvidos por peso financeiro."
+  }
+}

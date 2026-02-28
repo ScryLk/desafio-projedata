@@ -1,0 +1,80 @@
+{
+  "app": {
+    "title": "Projedata Challenge"
+  },
+  "nav": {
+    "products": "Products",
+    "rawMaterials": "Raw Materials",
+    "optimization": "Optimization"
+  },
+  "language": {
+    "label": "Language",
+    "pt-BR": "Português",
+    "en": "English"
+  },
+  "common": {
+    "code": "Code",
+    "name": "Name",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "remove": "Remove",
+    "stock": "Stock",
+    "unit": "un."
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Manage products and their compositions.",
+    "newProduct": "+ New Product",
+    "modalTitle": "New Product",
+    "priceLabel": "Price (R$)",
+    "codePlaceholder": "E.g.: PROD-001",
+    "namePlaceholder": "E.g.: Office Chair",
+    "compositionTitle": "Composition (Raw Materials)",
+    "selectPlaceholder": "Select...",
+    "stockOption": "stock: {quantity}",
+    "qtyPlaceholder": "Qty",
+    "noComposition": "No raw materials added.",
+    "saveProduct": "Save Product",
+    "validationCodeNamePrice": "Please fill in code, name, and a valid price.",
+    "validationComposition": "Add at least one raw material to the composition.",
+    "errorSave": "Error saving product.",
+    "errorLoad": "Error loading products.",
+    "emptyState": "No products registered.",
+    "compositionLabel": "Composition",
+    "confirmDelete": "Are you sure you want to delete this product?",
+    "errorDelete": "Error deleting product.",
+    "footer": "{count} product(s) registered."
+  },
+  "rawMaterials": {
+    "title": "Raw Materials",
+    "subtitle": "Manage raw materials inventory.",
+    "newMaterial": "+ New Raw Material",
+    "modalTitle": "New Raw Material",
+    "codePlaceholder": "E.g.: RM-001",
+    "namePlaceholder": "E.g.: Wood",
+    "stockQuantityLabel": "Stock Quantity",
+    "validationCodeName": "Please fill in code and name.",
+    "validationStockNegative": "Stock quantity cannot be negative.",
+    "errorSave": "Error saving raw material.",
+    "errorLoad": "Error loading raw materials.",
+    "emptyState": "No raw materials registered.",
+    "footer": "{count} raw material(s) registered."
+  },
+  "optimization": {
+    "title": "Production Optimization",
+    "subtitle": "Algorithm-based suggestion to maximize sales value with available inventory.",
+    "totalRevenue": "Estimated Total Revenue",
+    "errorLoad": "Error loading production suggestion.",
+    "retry": "Try again",
+    "emptyState": "No production suggestions available. Register products and raw materials first.",
+    "headerProduct": "Product",
+    "headerQuantity": "Quantity",
+    "headerUnitPrice": "Unit Price",
+    "headerTotalValue": "Total Value",
+    "strategyTitle": "Strategy Details:",
+    "strategyItem1": "Prioritizes products with higher unit sale value.",
+    "strategyItem2": "Raw materials allocated sequentially until exhaustion.",
+    "strategyItem3": "Resource conflicts resolved by financial weight."
+  }
+}
